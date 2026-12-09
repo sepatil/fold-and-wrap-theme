@@ -1,6 +1,3 @@
-/**
-Site footer template for the Fold and Wrap theme with logo and navigation menu.
-*/
 <footer class="site-footer">
 
     <div class="container">

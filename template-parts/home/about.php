@@ -12,7 +12,7 @@
                     <img
                         src="<?php echo esc_url(
                             get_template_directory_uri() .
-                            '/assets/images/about-craft.jpg'
+                            '/assets/images/paper-craft.png'
                         ); ?>"
                         alt="Handmade paper craft creations"
                         loading="lazy"
