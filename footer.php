@@ -1,5 +1,5 @@
 /**
-Site footer template for the Fold and Wrap theme.
+Site footer template for the Fold and Wrap theme with logo
 */
 <footer class="site-footer">
 
