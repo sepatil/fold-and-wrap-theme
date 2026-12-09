@@ -24,7 +24,7 @@
                 <?php fw_site_branding(); ?>
             </div>
 
-            <!-- Navigation -->
+            <!-- Top menu Navigation -->
             <nav class="primary-navigation" id="primary-navigation">
                 <?php
                 wp_nav_menu([
