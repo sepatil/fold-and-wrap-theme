@@ -1,0 +1,66 @@
+@use '../abstracts/variables' as *;
+
+/* Common section spacing */
+.section {
+    padding: $section-spacing 0;
+}
+:root {
+    --section-space-desktop: 88px;
+    --section-space-tablet: 68px;
+    --section-space-mobile: 48px;
+}
+/* Section headings */
+.section-heading {
+    max-width: 720px;
+    margin: 0 auto 48px;
+    text-align: center;
+
+    h2 {
+        margin-bottom: 16px;
+
+        span {
+            color: $primary;
+        }
+    }
+
+    p {
+        max-width: 620px;
+        margin: 0 auto;
+        color: $muted-color;
+    }
+}
+
+/* Section eyebrow text */
+.eyebrow {
+    display: inline-block;
+    color: $primary;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 16px;
+}
+
+/* Background variations */
+.section--cream {
+    background: $cream;
+}
+
+.section--white {
+    background: $white;
+}
+
+.section--beige {
+    background: $beige;
+}
+
+/* Decorative section spacing */
+.section--compact {
+    padding: 60px 0;
+}
+
+@media (max-width: 767px) {
+    .section-heading {
+        margin-bottom: 32px;
+    }
+}

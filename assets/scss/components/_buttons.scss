@@ -1,0 +1,166 @@
+@use 'sass:color';
+@use '../abstracts/variables' as *;
+
+/* Base button */
+.button {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+
+    padding: 13px 27px;
+    min-height: 50px;
+
+    border: 2px solid transparent;
+    border-radius: 50px;
+
+    font-family: $font-primary;
+    font-size: 15px;
+    font-weight: 800;
+    line-height: 1.2;
+    text-decoration: none;
+
+    cursor: pointer;
+    overflow: hidden;
+
+    transition:
+        transform 0.3s ease,
+        background-color 0.3s ease,
+        color 0.3s ease,
+        box-shadow 0.3s ease;
+
+    &:hover {
+        transform: translateY(-4px);
+    }
+
+    &:focus-visible {
+        outline: 3px solid $accent;
+        outline-offset: 4px;
+    }
+
+    &:active {
+        transform: translateY(-1px);
+    }
+}
+
+/* Primary button */
+.button--primary {
+    background: $primary;
+    border-color: $primary;
+    color: $white;
+
+    &:hover {
+        background: $turquoise;
+        border-color: $turquoise;
+        color: $white;
+    }
+}
+
+.button--secondary {
+    background: $secondary;
+    border-color: $secondary;
+    color: $white;
+
+    &:hover {
+        background: #D90B51;
+        border-color: #D90B51;
+        color: $white;
+    }
+}
+
+.button--outline {
+    border: 2px solid $primary;
+    background: transparent;
+    color: $primary;
+
+    &:hover {
+        background: $primary;
+        color: $white;
+    }
+}
+
+/* Soft yellow button */
+.button--soft {
+    background: $soft-yellow;
+    color: $heading-color;
+    border-color: $accent;
+
+    &:hover {
+        background: $accent;
+        color: $heading-color;
+    }
+}
+
+
+
+/* White button for dark backgrounds */
+.button--light {
+    background: $white;
+    color: $primary;
+
+    &:hover {
+        background: $gold;
+        color: $heading-color;
+    }
+}
+
+/* Text link button */
+.button--text {
+    padding: 8px 0;
+    min-height: auto;
+    border: 0;
+    border-radius: 0;
+    background: transparent;
+    color: $primary;
+    box-shadow: none;
+
+    &:hover {
+        color: $secondary;
+        gap: 15px;
+        transform: none;
+    }
+}
+
+/* Small decorative star */
+.button__star {
+    color: $accent;
+    font-size: 18px;
+    transition: transform 0.3s ease;
+}
+
+.button:hover .button__star {
+    transform: rotate(45deg) scale(1.2);
+}
+
+/* Arrow movement */
+.button__arrow {
+    display: inline-block;
+    transition: transform 0.3s ease;
+}
+
+.button:hover .button__arrow {
+    transform: translateX(5px);
+}
+
+/* Small button */
+.button--small {
+    min-height: 40px;
+    padding: 10px 20px;
+    font-size: 13px;
+}
+
+/* Large button */
+.button--large {
+    min-height: 56px;
+    padding: 16px 34px;
+    font-size: 16px;
+}
+
+/* Responsive */
+@media (max-width: 575px) {
+    .button {
+        padding: 12px 22px;
+        font-size: 14px;
+    }
+}

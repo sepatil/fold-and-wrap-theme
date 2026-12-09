@@ -1,0 +1,76 @@
+@use '../abstracts/variables' as *;
+
+.video-card {
+    background: $white;
+    border-radius: $border-radius-large;
+    overflow: hidden;
+    box-shadow: $shadow-soft;
+    transition: $transition;
+
+    &:hover {
+        transform: translateY(-5px);
+    }
+
+    &__image {
+        position: relative;
+        overflow: hidden;
+        aspect-ratio: 16 / 10;
+
+        img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+            transition: $transition;
+        }
+    }
+
+    &:hover &__image img {
+        transform: scale(1.05);
+    }
+
+    &__play {
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+
+        width: 54px;
+        height: 54px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+
+        background: $secondary;
+        color: $white;
+        border-radius: 50%;
+        font-size: 20px;
+    }
+
+    &__content {
+        padding: 22px;
+    }
+
+    &__date {
+        color: $muted-color;
+        font-size: 13px;
+        margin-bottom: 8px;
+    }
+
+    &__title {
+        font-family: $font-heading;
+        font-size: 20px;
+        font-weight: 600;
+        color: $heading-color;
+        margin-bottom: 12px;
+    }
+
+    &__link {
+        color: $primary;
+        font-weight: 700;
+
+        &:hover {
+            color: $secondary;
+        }
+    }
+}

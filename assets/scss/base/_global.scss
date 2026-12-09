@@ -1,0 +1,51 @@
+@use '../abstracts/variables' as *;
+
+:root {
+    --bs-primary: #087F8C;
+    --bs-primary-rgb: 8, 127, 140;
+    --bs-secondary: #ED3975;
+    --bs-body-bg: #FFF9F3;
+    --bs-body-color: #55545A;
+}
+
+body {
+    background: $cream;
+    overflow-x: hidden;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+a {
+    text-decoration: none;
+    transition: $transition;
+}
+
+.container {
+    max-width: $container-width;
+}
+
+.section {
+    padding: $section-spacing 0;
+}
+
+.eyebrow {
+    color: $primary;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 16px;
+}
+
+.section-heading {
+    text-align: center;
+    max-width: 720px;
+    margin: 0 auto 48px;
+
+    h2 span {
+        color: $primary;
+    }
+}

@@ -1,0 +1,65 @@
+// ==========================================
+// FOLD & WRAP BRAND COLOURS
+// ==========================================
+
+// Primary brand
+$primary: #175C67;
+$secondary: #F31161;
+$accent: #E69F26;
+
+// Supporting brand colours
+$gold: #E69F26;
+$deep-teal: #175C67;
+$turquoise: #04909F;
+$brand-pink: #F31161;
+
+// Background colours
+$cream: #FCF1DE;
+$white: #FFFFFF;
+$beige: #F8D8A9;
+
+// Soft backgrounds
+$soft-pink: #FCE0E9;
+$soft-yellow: #FCECCF;
+$soft-teal: #D9EEF0;
+$soft-lavender: #F0EAF7;
+
+// Typography colours
+$heading-color: #34343A;
+$body-color: #55545A;
+$muted-color: #858187;
+
+// ==========================================
+// TYPOGRAPHY
+// ==========================================
+
+$heading-font: 'Poppins', sans-serif;
+$body-font: 'Nunito Sans', sans-serif;
+
+// ==========================================
+// BOOTSTRAP OVERRIDES
+// ==========================================
+
+$primary: #175C67;
+$secondary: #F31161;
+$success: #198754;
+$warning: #E69F26;
+$body-bg: #FFFFFF;
+$body-color: #55545A;
+
+// Typography
+$font-primary: 'Nunito Sans', sans-serif;
+$font-heading: 'Poppins', sans-serif;
+
+// Layout
+$container-width: 1200px;
+$section-spacing: clamp(64px, 8vw, 104px);
+
+// Borders and shadows
+$border-radius: 12px;
+$border-radius-large: 20px;
+
+$shadow-soft: 0 12px 35px rgba(52, 52, 58, 0.08);
+
+// Transitions
+$transition: all 0.25s ease;

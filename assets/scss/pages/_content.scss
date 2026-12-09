@@ -1,0 +1,71 @@
+.content-section { min-height: 55vh; }
+.content-container { max-width: 850px; }
+.entry-content { font-size: 1.05rem; }
+.entry-content > * { margin-bottom: 1.4rem; }
+.entry-content h2, .entry-content h3 { margin-top: 2rem; }
+.single-post__image { margin: 2rem 0; overflow: hidden; border-radius: 1rem; }
+.single-post__image img { width: 100%; }
+@media (max-width: 991px) {
+
+    .hero-visual {
+        min-height: 350px;
+    }
+
+    .category-card {
+        min-height: 220px;
+    }
+
+}
+
+@media (max-width: 767px) {
+
+    .hero-section {
+        padding: 45px 0;
+        text-align: center;
+    }
+
+    .hero-description {
+        margin-inline: auto;
+    }
+
+    .hero-actions {
+        justify-content: center;
+    }
+
+    .hero-visual {
+        min-height: 330px;
+    }
+
+    .hero-visual__circle {
+        width: 280px;
+        height: 280px;
+    }
+
+    .custom-order-inner {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .section {
+        padding: 60px 0;
+    }
+
+}
+
+@media (max-width: 575px) {
+
+    .category-card {
+        padding: 16px;
+        min-height: 190px;
+    }
+
+    .product-card__image,
+    .video-card__image {
+        height: 175px;
+    }
+
+    .hero-section h1 {
+        font-size: 40px;
+    }
+
+}

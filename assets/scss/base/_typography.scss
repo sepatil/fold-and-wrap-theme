@@ -1,0 +1,32 @@
+@use '../abstracts/variables' as *;
+
+body {
+    font-family: $font-primary;
+    font-size: 16px;
+    line-height: 1.7;
+    color: $body-color;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font-family: $font-heading;
+    color: $heading-color;
+    font-weight: 600;
+    line-height: 1.25;
+}
+
+h1 {
+    font-size: clamp(38px, 5vw, 68px);
+}
+
+h2 {
+    font-size: clamp(30px, 3.5vw, 46px);
+}
+
+p {
+    margin-bottom: 1rem;
+}
