@@ -1,6 +1,6 @@
 <?php
 /**
- * Fold and Wrap theme setup and assets.
+ * Fold and Wrap theme setup and assets. fold-and-wrap-theme
  *
  * @package Fold_And_Wrap
  */
