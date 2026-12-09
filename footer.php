@@ -1,3 +1,6 @@
+/**
+Site footer template for the Fold and Wrap theme.
+*/
 <footer class="site-footer">
 
     <div class="container">
