@@ -1,7 +1,7 @@
 
 <?php
 /**
- * Front Page Template
+ * Front Page Template of the Fold and Wrap theme.
  * Fold & Wrap
  */
 
