@@ -19,7 +19,7 @@
     <div class="container">
         <div class="header-inner">
 
-            <!-- Original Logo top branding -->
+            <!-- Original Logo top branding before menu -->
             <div class="site-branding">
                 <?php fw_site_branding(); ?>
             </div>
